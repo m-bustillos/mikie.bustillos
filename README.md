@@ -1,4 +1,3 @@
-[index (1).html](https://github.com/user-attachments/files/36854945/index.1.html)
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Mikie Bustillos, portfolio</title><meta name="claude:search" content="Animated portfolio of Mikie Magracia Bustillos, covering bookkeeping, digital marketing and administration. Includes selected work, experience, leadership, skills and contact details.">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
